@@ -1,19 +1,19 @@
 class Patent < Formula
   desc "A prior-art search for your code ideas — has this dev tool already been shipped?"
   homepage "https://github.com/r14dd/patent"
-  version "0.14.5"
+  version "0.15.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/r14dd/patent/releases/download/v0.14.5/patent-aarch64-apple-darwin.tar.xz"
-    sha256 "67e070b1ebae088b55e15b0ee7afcd539cbabd603a562718fdb25afce611e51c"
+    url "https://github.com/r14dd/patent/releases/download/v0.15.0/patent-aarch64-apple-darwin.tar.xz"
+    sha256 "ab8fa9820e2c3442e2cc61f7a8fe502371eb972b1b9efc04ab4cb0ec635ab4c3"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/r14dd/patent/releases/download/v0.14.5/patent-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f5818f58f305ce8601bbdac36a0dabf1041318b06a589d22fd64ede90bc1ec95"
+      url "https://github.com/r14dd/patent/releases/download/v0.15.0/patent-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "12dfcdc5134a7c2d3d557b455fd04ca26ce3d4fa205424144228cc5656a26061"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/r14dd/patent/releases/download/v0.14.5/patent-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9544b1c1b2d4959763c5d5e85659e287599b85d7cf337d125d97247adc94104c"
+      url "https://github.com/r14dd/patent/releases/download/v0.15.0/patent-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "978db8aa8db4a7eb526de0b78d7d78d72146921acf24624045f33352f22a5e11"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
